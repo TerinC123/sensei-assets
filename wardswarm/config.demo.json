@@ -1,0 +1,9 @@
+{
+  "fetch": {"offline": true, "fixture_pages": "fixtures/pages.json"},
+  "locator": {"provider": "fixture", "file": "fixtures/congregations.json", "page_limit": 4},
+  "search": {"provider": "fixture", "file": "fixtures/search.json", "limit": 5},
+  "geocode": {"provider": "fixture", "file": "fixtures/geocode.json"},
+  "master": {"workers": 8, "max_tasks": 3000, "max_fetches": 500, "deadline_s": 120},
+  "grid": {"tile_deg": 0.1},
+  "output": {"dir": "out"}
+}

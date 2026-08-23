@@ -1,0 +1,10 @@
+{
+  "_note": "SYNTHETIC. Maps query tokens to fixture page URLs so the search bot works offline.",
+  "Provo YSA 12th Ward sacrament meeting time": ["https://example.org/provo-ysa-12"],
+  "Provo YSA 45th Ward sacrament meeting time": ["https://example.org/provo-ysa-45"],
+  "Orem Mid-Singles Ward sacrament meeting time": ["https://example.org/orem-mid-singles"],
+  "Provo YSA 3rd Stake singles ward meeting times schedule": ["https://example.org/provo-ysa-3rd-stake"],
+  "Orem YSA Stake young single adult ward schedule": ["https://example.org/orem-ysa-stake"],
+  "Provo YSA 88th Ward sacrament": ["https://example.org/provo-ysa-3rd-stake"],
+  "Springville Stake single adult ward": ["https://example.org/springville-sa"]
+}

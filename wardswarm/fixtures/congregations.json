@@ -1,0 +1,33 @@
+{
+  "_note": "SYNTHETIC DEMO DATA. These wards, addresses and unit numbers are invented for testing the pipeline offline. They are not real congregations and must never be published as an index.",
+  "records": [
+    {"name": "Provo YSA 12th Ward", "unit_number": "1000012", "lat": 40.246, "lng": -111.658,
+     "address": "450 N 900 E, Provo, UT 84604", "stake": "Provo YSA 3rd Stake",
+     "url": "https://example.org/provo-ysa-12"},
+    {"name": "12th YSA Ward (Provo)", "lat": 40.2461, "lng": -111.6581,
+     "address": "450 North 900 East, Provo, UT 84604", "stake": "Provo YSA 3rd Stake"},
+    {"name": "Provo YSA 45th Ward", "unit_number": "1000045", "lat": 40.251, "lng": -111.671,
+     "address": "1220 N 150 E, Provo, UT 84604", "stake": "Provo YSA 3rd Stake",
+     "url": "https://example.org/provo-ysa-45"},
+    {"name": "Provo YSA 61st Ward", "unit_number": "1000061", "lat": 40.239, "lng": -111.649,
+     "address": "77 E 700 N, Provo, UT 84606", "stake": "Provo YSA 7th Stake",
+     "sacrament_time": "13:00"},
+    {"name": "Provo YSA 88th Ward", "unit_number": "1000088", "lat": 40.2405, "lng": -111.6395,
+     "address": "300 S University Ave, Provo, UT 84601", "stake": "Provo YSA 7th Stake"},
+    {"name": "Orem Mid-Singles Ward", "unit_number": "2000031", "lat": 40.297, "lng": -111.695,
+     "address": "850 S State St, Orem, UT 84058", "stake": "Orem Mid Singles Stake",
+     "url": "https://example.org/orem-mid-singles"},
+    {"name": "Orem YSA 3rd Ward", "unit_number": "2000003", "lat": 40.304, "lng": -111.702,
+     "address": "1600 N 400 W, Orem, UT 84057", "stake": "Orem YSA Stake"},
+    {"name": "Springville Single Adult Ward", "unit_number": "3000046", "lat": 40.165,
+     "lng": -111.611, "address": "245 S Main St, Springville, UT 84663",
+     "stake": "Springville Stake", "age_range": "46+"},
+    {"name": "Provo Spanish YSA Branch", "unit_number": "1000099", "lat": 40.2445,
+     "lng": -111.6605, "address": "550 N 200 W, Provo, UT 84601",
+     "stake": "Provo YSA 3rd Stake", "language": "Spanish"},
+    {"name": "Riverside 8th Ward", "unit_number": "4000008", "lat": 40.255, "lng": -111.665,
+     "address": "1900 N Canyon Rd, Provo, UT 84604", "stake": "Provo Riverside Stake"},
+    {"name": "Sharon Park 2nd Ward", "unit_number": "4000002", "lat": 40.299, "lng": -111.688,
+     "address": "500 E 800 N, Orem, UT 84057", "stake": "Orem Sharon Park Stake"}
+  ]
+}
